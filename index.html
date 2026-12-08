@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Webpop. — Bespoke Web Design Agency London</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link href="https://api.fontshare.com/v2/css?f[]=switzer@400,500,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <!-- Editorial theme (inspired by miguelrecio.es). Remove this line to go back to the original look. -->
+  <link rel="stylesheet" href="css/theme-editorial.css" />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+        "gsap": "https://cdn.jsdelivr.net/npm/gsap@3.12.5/index.js",
+        "gsap/ScrollTrigger": "https://cdn.jsdelivr.net/npm/gsap@3.12.5/ScrollTrigger.js",
+        "lenis": "https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.mjs"
+      }
+    }
+  </script>
+</head>
+<body class="is-loading">
+
+  <!-- PRELOADER -->
+  <div class="preloader" aria-hidden="true">
+    <div class="preloader__word">
+      <span class="preloader__letters">
+        <span>W</span><span>E</span><span>B</span><span>P</span><span>O</span><span>P</span>
+      </span><span class="preloader__dot"></span>
+    </div>
+    <div class="preloader__meta">
+      <span>Bespoke web design — London</span>
+      <span class="preloader__count"><span class="js-count">0</span>%</span>
+    </div>
+    <div class="preloader__bar"><span></span></div>
+  </div>
+
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
+
+  <!-- NAV -->
+  <header class="nav">
+    <a href="#" class="nav__logo">WEBPOP<span class="dot">.</span></a>
+    <nav class="nav__links" aria-label="Main">
+      <a href="#work">Our Work</a>
+      <a href="#services">Design</a>
+      <a href="#services">Development</a>
+      <a href="#about">Agency</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav__right">
+    <span class="status"><i></i>Available</span>
+    <a href="#contact" class="btn btn--pink btn--sm magnetic">
+      <span>Work With Us</span><i class="btn__icon">→</i>
+    </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO (editorial layout: type left, framed video + glass lens right) -->
+    <section class="hero" id="top">
+      <div class="hero__inner container">
+        <div class="hero__copy">
+          <h1 class="hero__title">
+            <span class="reveal-line"><span>Bespoke</span></span>
+            <span class="reveal-line"><span>web design</span></span>
+            <span class="reveal-line"><span>agency</span></span>
+            <span class="reveal-line"><span class="accent">London.</span></span>
+          </h1>
+          <p class="hero__meta fade-up">Webpop Design — custom websites for ambitious brands, from our Primrose Hill studio</p>
+          <p class="hero__lead fade-up">
+            Bespoke websites, ecommerce stores and digital platforms. Strategy, UX, design and
+            SEO‑friendly WordPress development — one team from first call to launch, since 2008.
+          </p>
+          <div class="hero__actions fade-up">
+            <a href="#contact" class="btn btn--pink magnetic"><span>Get a Proposal</span><i class="btn__icon">→</i></a>
+            <a href="#work" class="text-link">Or view our work →</a>
+          </div>
+          <p class="hero__rating fade-up"><span class="stars">★★★★★</span> Rated five stars on Google</p>
+        </div>
+
+        <div class="hero__side fade-up">
+          <figure class="hero__media">
+            <video class="hero__video" autoplay muted loop playsinline crossorigin="anonymous" preload="auto"
+              poster="https://www.webpopdesign.com/wp-content/uploads/2026/04/london-web-design-agency-poster.webp" aria-hidden="true">
+              <source src="https://www.webpopdesign.com/wp-content/uploads/2026/03/london-web-design-agency-camden.mp4" type="video/mp4" />
+            </video>
+            <canvas class="hero__canvas" aria-hidden="true"></canvas>
+            <figcaption>Fig. 01 — Camden, London · in colour through the lens</figcaption>
+          </figure>
+          <div class="hero__quote">
+            <span class="avatar">TM</span>
+            <div>
+              <p>“Conversions increased by 35% after a successful website launch.”</p>
+              <span>Tim Marshall — Allegiant Finance</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTRO -->
+    <section class="intro" id="about">
+      <div class="container intro__grid">
+        <div class="intro__copy">
+          <p class="eyebrow eyebrow--dark">About the studio</p>
+          <h2 class="h2 split-lines">Bespoke web design for ambitious &amp; fast‑growing <span class="accent">businesses.</span></h2>
+          <p class="intro__big js-words">
+            We partner with founders, senior marketers and in‑house teams to create bespoke websites
+            that reflect the quality of their business — and deliver measurable results.
+          </p>
+          <p class="intro__body reveal-up">
+            Every website is built from the ground up, quoted at a fixed price and delivered to agreed
+            milestones. Some clients have been with us for over ten years.
+          </p>
+          <ul class="intro__stats reveal-up">
+            <li><strong>300+</strong><span>Projects delivered</span></li>
+            <li><strong>20+</strong><span>Sectors</span></li>
+            <li><strong>2008</strong><span>Building since</span></li>
+          </ul>
+          <a href="#contact" class="btn btn--dark magnetic reveal-up"><span>Read More About Us</span><i class="btn__icon">→</i></a>
+        </div>
+
+        <div class="intro__stage" aria-hidden="true">
+          <div class="stage">
+            <div class="browser browser--a" data-depth="1">
+              <div class="browser__bar"><i></i><i></i><i></i><span>everymindatwork.com</span></div>
+              <img src="https://www.webpopdesign.com/wp-content/uploads/2026/05/mental-health-platform-website-design-project.png" alt="" loading="lazy" />
+            </div>
+            <div class="browser browser--b" data-depth="2.2">
+              <div class="browser__bar"><i></i><i></i><i></i><span>breakspeare-energy.co.uk</span></div>
+              <img src="https://www.webpopdesign.com/wp-content/uploads/2026/05/energy-company-website-design-project.png" alt="" loading="lazy" />
+            </div>
+            <div class="browser browser--c" data-depth="3.4">
+              <div class="browser__bar"><i></i><i></i><i></i><span>shop / organic-colour</span></div>
+              <img src="https://www.webpopdesign.com/wp-content/uploads/2026/05/ecommerce-website-design-organic-hair-product-page.png" alt="" loading="lazy" />
+            </div>
+            <div class="stage__badge" data-depth="4">
+              <svg viewBox="0 0 120 120"><defs><path id="circ" d="M60,60 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0" /></defs>
+                <text><textPath href="#circ">FIXED PRICE · ON TIME · BESPOKE · </textPath></text></svg>
+              <span class="dot">●</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="services" id="services">
+      <div class="container services__head">
+        <div>
+          <p class="eyebrow eyebrow--dark">What we do</p>
+          <h2 class="h2 split-lines">Custom website design, development &amp; digital <span class="accent">support.</span></h2>
+        </div>
+        <p class="services__lead reveal-up">
+          Websites, ecommerce stores and platforms for businesses needing more than a refresh —
+          all handled from our London studio.
+        </p>
+      </div>
+
+      <div class="services__viewport">
+        <div class="services__track">
+          <article class="card">
+            <span class="card__num">01</span>
+            <h3>Web Design in London</h3>
+            <p>Bespoke websites designed and built from scratch around your brand, never forced into a template — built to turn visits into enquiries.</p>
+            <ul class="card__tags"><li>UX</li><li>UI Design</li><li>Figma</li></ul>
+            <a href="#contact" class="card__link">Explore <i>→</i></a>
+          </article>
+          <article class="card">
+            <span class="card__num">02</span>
+            <h3>Website Redesign</h3>
+            <p>Rebuild structure, design and performance around how your business works today — without losing search visibility or what already works.</p>
+            <ul class="card__tags"><li>Audit</li><li>Migration</li><li>SEO-safe</li></ul>
+            <a href="#contact" class="card__link">Explore <i>→</i></a>
+          </article>
+          <article class="card">
+            <span class="card__num">03</span>
+            <h3>Content-Managed Websites</h3>
+            <p>WordPress sites that give your team full control after launch: flexible layouts, a clear admin area and handover training included.</p>
+            <ul class="card__tags"><li>WordPress</li><li>CMS</li><li>Training</li></ul>
+            <a href="#contact" class="card__link">Explore <i>→</i></a>
+          </article>
+          <article class="card">
+            <span class="card__num">04</span>
+            <h3>Ecommerce Stores</h3>
+            <p>Online stores that make products easy to find and checkout quick to complete, so more visits turn into orders as you scale.</p>
+            <ul class="card__tags"><li>Shopify</li><li>Checkout</li><li>CRO</li></ul>
+            <a href="#contact" class="card__link">Explore <i>→</i></a>
+          </article>
+          <article class="card">
+            <span class="card__num">05</span>
+            <h3>Online Store Builds</h3>
+            <p>WooCommerce builds to manage products, orders and stock day to day — with custom functionality and third-party integrations handled.</p>
+            <ul class="card__tags"><li>WooCommerce</li><li>Integrations</li></ul>
+            <a href="#contact" class="card__link">Explore <i>→</i></a>
+          </article>
+          <article class="card">
+            <span class="card__num">06</span>
+            <h3>Web Development</h3>
+            <p>Secure digital platforms, integrations and custom functionality designed around complex requirements and able to grow with you.</p>
+            <ul class="card__tags"><li>PHP</li><li>APIs</li><li>Platforms</li></ul>
+            <a href="#contact" class="card__link">Explore <i>→</i></a>
+          </article>
+          <article class="card">
+            <span class="card__num">07</span>
+            <h3>Frontend Development</h3>
+            <p>Approved designs developed into fast, responsive, accessible pages — tested across mobile, tablet and desktop.</p>
+            <ul class="card__tags"><li>Performance</li><li>A11y</li><li>Responsive</li></ul>
+            <a href="#contact" class="card__link">Explore <i>→</i></a>
+          </article>
+          <article class="card">
+            <span class="card__num">08</span>
+            <h3>Custom Functionality</h3>
+            <p>When third-party tools fall short: custom WordPress plugins, API integrations, internal tools and journeys shaped around your setup.</p>
+            <ul class="card__tags"><li>Plugins</li><li>Automation</li></ul>
+            <a href="#contact" class="card__link">Explore <i>→</i></a>
+          </article>
+          <article class="card card--cta">
+            <h3>Not sure what you need<span class="dot">?</span></h3>
+            <p>Tell us about the project and we'll come back within one working day.</p>
+            <a href="#contact" class="btn btn--pink magnetic"><span>Get a Proposal</span><i class="btn__icon">→</i></a>
+          </article>
+        </div>
+      </div>
+      <div class="container services__progress"><span class="js-progress"></span></div>
+    </section>
+
+    <!-- FEATURED PROJECTS -->
+    <section class="projects" id="work">
+      <canvas class="projects__canvas" aria-hidden="true"></canvas>
+      <div class="projects__ui container">
+        <div class="projects__top">
+          <div>
+            <p class="eyebrow">Featured work</p>
+            <h2 class="h2 h2--light">Featured website <span class="accent">projects.</span></h2>
+          </div>
+          <p class="projects__count"><span class="js-proj-index">01</span><span class="sep">/</span><span class="js-proj-total">06</span></p>
+        </div>
+
+        <div class="projects__bottom">
+          <div class="proj-info" aria-live="polite">
+            <p class="proj-info__client js-proj-client"></p>
+            <h3 class="proj-info__title js-proj-title"></h3>
+            <p class="proj-info__desc js-proj-desc"></p>
+            <ul class="proj-info__tags js-proj-tags"></ul>
+          </div>
+          <div class="projects__side">
+            <ol class="proj-dots js-proj-dots"></ol>
+            <a href="#contact" class="btn btn--pink magnetic"><span>View Our Work</span><i class="btn__icon">→</i></a>
+          </div>
+        </div>
+      </div>
+      <p class="projects__hint">Scroll to explore</p>
+    </section>
+
+    <!-- PROCESS -->
+    <section class="process" id="process">
+      <div class="container process__grid">
+        <div class="process__left">
+          <p class="eyebrow eyebrow--dark">How we work</p>
+          <h2 class="h2 split-lines">Our web design <span class="accent">process.</span></h2>
+          <p class="process__lead reveal-up">How a website moves from planning to launch — on time and on budget.</p>
+          <ol class="steps reveal-up">
+            <li class="is-active"><span>01</span>Discovery &amp; Technical Scoping</li>
+            <li><span>02</span>Wireframing &amp; UX Design</li>
+            <li><span>03</span>Custom Development &amp; Build</li>
+            <li><span>04</span>Quality Assurance &amp; Testing</li>
+            <li><span>05</span>SEO Foundations &amp; Final Checks</li>
+            <li><span>06</span>Launch &amp; Post‑Launch Support</li>
+            <i class="steps__line"><b class="js-steps-fill"></b></i>
+          </ol>
+        </div>
+
+        <div class="process__stage">
+          <div class="tunnel">
+            <div class="tunnel__floor" aria-hidden="true"></div>
+            <article class="step-card">
+              <span class="step-card__num">01</span>
+              <h3>Discovery &amp; Technical Scoping</h3>
+              <p>We get to know your business, audience, competitors and current performance — analytics and rankings included — so every decision is tied to a commercial reason.</p>
+              <ul><li>Analytics review</li><li>Competitors</li><li>Sitemap</li></ul>
+            </article>
+            <article class="step-card">
+              <span class="step-card__num">02</span>
+              <h3>Wireframing &amp; UX Design</h3>
+              <p>Detailed desktop and mobile wireframes settle structure and flow, then the design is prototyped in Figma so you can review it before any code is written.</p>
+              <ul><li>Wireframes</li><li>Figma prototype</li><li>User journeys</li></ul>
+            </article>
+            <article class="step-card">
+              <span class="step-card__num">03</span>
+              <h3>Custom Development &amp; Build</h3>
+              <p>Approved designs become a secure, fast site with maintainable code and flexible content management your team can extend after launch.</p>
+              <ul><li>WordPress</li><li>Custom blocks</li><li>Security</li></ul>
+            </article>
+            <article class="step-card">
+              <span class="step-card__num">04</span>
+              <h3>Quality Assurance &amp; Testing</h3>
+              <p>Tested across major browsers and devices: speed, images, responsiveness, links, forms and key conversion journeys — so nothing breaks after launch.</p>
+              <ul><li>Cross-browser</li><li>Speed</li><li>Forms</li></ul>
+            </article>
+            <article class="step-card">
+              <span class="step-card__num">05</span>
+              <h3>SEO Foundations &amp; Final Checks</h3>
+              <p>Old URLs mapped, redirects in place and metadata checked, so the rankings you already have carry over and traffic doesn't dip after launch.</p>
+              <ul><li>Redirect map</li><li>Metadata</li><li>Rankings</li></ul>
+            </article>
+            <article class="step-card">
+              <span class="step-card__num">06</span>
+              <h3>Launch &amp; Post‑Launch Support</h3>
+              <p>Deployed to live servers with final performance checks, then dedicated support for security patches, updates, fixes and tuning.</p>
+              <ul><li>Go-live</li><li>30 days support</li><li>Maintenance</li></ul>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STATS -->
+    <section class="stats">
+      <div class="container">
+        <p class="eyebrow">Trusted by growing businesses across London &amp; the UK</p>
+        <ul class="stats__grid">
+          <li><strong><span class="js-count-up" data-to="18">0</span></strong><span>Years experience</span></li>
+          <li><strong><span class="js-count-up" data-to="300">0</span><em>+</em></strong><span>Websites launched</span></li>
+          <li><strong><span class="js-count-up" data-to="5" data-decimals="1">0</span><em>★</em></strong><span>Average Google rating</span></li>
+          <li><strong><span class="js-count-up" data-to="20">0</span><em>+</em></strong><span>Sectors served</span></li>
+        </ul>
+      </div>
+      <div class="marquee" aria-label="Clients">
+        <div class="marquee__track">
+          <span>Bloomridge</span><i>●</i><span>All Response Media</span><i>●</i><span>Motorflog</span><i>●</i>
+          <span>DEXScanner</span><i>●</i><span>Everymind at Work</span><i>●</i><span>Cygnus Instruments</span><i>●</i>
+          <span>Allegiant Finance</span><i>●</i><span>Pineapple Contracts</span><i>●</i><span>Solutions Review</span><i>●</i>
+          <span>Black Sheep Press</span><i>●</i>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="testimonials">
+      <div class="container testimonials__head">
+        <div>
+          <p class="eyebrow eyebrow--dark">Testimonials</p>
+          <h2 class="h2 split-lines">What our clients <span class="accent">say.</span></h2>
+        </div>
+        <div class="testimonials__nav reveal-up">
+          <button class="round-btn js-prev" aria-label="Previous testimonial">←</button>
+          <button class="round-btn js-next" aria-label="Next testimonial">→</button>
+        </div>
+      </div>
+      <div class="quotes js-quotes">
+        <figure class="quote">
+          <div class="quote__stars">★★★★★</div>
+          <blockquote>Thanks to the team's efforts, the company's conversions <mark>increased by 35%</mark> after a successful website launch. Their reliable delivery times and work quality were the highlights.</blockquote>
+          <figcaption><span class="avatar">TM</span><span><b>Tim Marshall</b>Allegiant Finance</span></figcaption>
+        </figure>
+        <figure class="quote">
+          <div class="quote__stars">★★★★★</div>
+          <blockquote>We approached Webpop to redesign our WordPress website and have used them for <mark>all our e‑commerce solutions</mark> since. Responsive, communicative and they work all hours to get the job done.</blockquote>
+          <figcaption><span class="avatar">RF</span><span><b>Rob Fever</b>Pineapple Contracts</span></figcaption>
+        </figure>
+        <figure class="quote">
+          <div class="quote__stars">★★★★★</div>
+          <blockquote>Alan understood our project immediately and recommended a clear course of development that was <mark>transparent in scope and pricing</mark>. I highly recommend working with Alan and Webpop.</blockquote>
+          <figcaption><span class="avatar">DA</span><span><b>Doug Atkinson</b>Solutions Review</span></figcaption>
+        </figure>
+        <figure class="quote">
+          <div class="quote__stars">★★★★★</div>
+          <blockquote>Webpop has delivered solutions to a variety of platform challenges, leading to <mark>improved operability</mark>. Attentive and proactive — which supports our ongoing partnership.</blockquote>
+          <figcaption><span class="avatar">RH</span><span><b>Rachael Hughes</b>Black Sheep Press</span></figcaption>
+        </figure>
+        <figure class="quote">
+          <div class="quote__stars">★★★★★</div>
+          <blockquote>A delight to work with, from discovery through design to launch. I appreciate their <mark>attention to detail</mark> and a site that's easy to use on the front and back end.</blockquote>
+          <figcaption><span class="avatar">TD</span><span><b>Thubten Damcho</b>Thubten Chodron</span></figcaption>
+        </figure>
+      </div>
+      <p class="container testimonials__foot reveal-up">★ 5.0 on Google — from 20 reviews</p>
+    </section>
+
+    <!-- WHY CHOOSE US -->
+    <section class="why">
+      <div class="container why__grid">
+        <div class="why__left">
+          <p class="eyebrow eyebrow--dark">Why Webpop</p>
+          <h2 class="h2 split-lines">Why choose Webpop <span class="accent">Design.</span></h2>
+          <p class="why__text reveal-up">
+            Our team has built bespoke websites together since 2008 — designers, WordPress and WooCommerce
+            developers and SEO specialists under one roof in Primrose Hill. Every site is shaped around your
+            commercial goals: lightweight, quick to load and secure as it grows.
+          </p>
+          <a href="#contact" class="btn btn--pink magnetic reveal-up"><span>Start a Proposal</span><i class="btn__icon">→</i></a>
+        </div>
+        <div class="why__tiles">
+          <article class="tile">
+            <span class="tile__icon">01</span>
+            <h3>One designer, start to finish</h3>
+            <p>An experienced designer runs your project from first call to launch — no hand-offs, nothing lost.</p>
+          </article>
+          <article class="tile tile--pink">
+            <span class="tile__icon">£</span>
+            <h3>Fixed price, no surprises</h3>
+            <p>Quoted upfront and delivered to agreed milestones, with no hidden costs added later.</p>
+          </article>
+          <article class="tile tile--dark">
+            <span class="tile__icon">⚡</span>
+            <h3>Fast, secure, built to grow</h3>
+            <p>Lean builds that load quickly, with security handled properly from day one.</p>
+          </article>
+          <article class="tile">
+            <span class="tile__icon">{ }</span>
+            <h3>Custom when plugins fall short</h3>
+            <p>Bespoke functionality and integrations so the site does exactly what your business needs.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq" id="faq">
+      <div class="container faq__grid">
+        <div class="faq__left">
+          <p class="eyebrow eyebrow--dark">FAQ</p>
+          <h2 class="h2 split-lines">Frequently asked <span class="accent">questions.</span></h2>
+          <div class="faq__card reveal-up">
+            <p>Still have a question?</p>
+            <a href="tel:+442079983935">020 7998 3935</a>
+            <a href="mailto:hello@webpopdesign.com">hello@webpopdesign.com</a>
+          </div>
+        </div>
+        <div class="faq__list">
+          <details class="qa" open>
+            <summary>What's it like to work with our web design agency?<i></i></summary>
+            <div class="qa__body"><p>You work directly with an experienced designer who runs your project from first call to launch — no passing between account managers and build teams. Regular Zoom check‑ins and Figma layouts you can comment on keep it close, deadlines hold and nothing gets lost in handovers.</p></div>
+          </details>
+          <details class="qa">
+            <summary>How much does website design in London cost?<i></i></summary>
+            <div class="qa__body"><p>Pricing depends on size, design requirements and technical complexity. You get a fixed‑price proposal upfront with no hidden costs. Projects typically start from <b>£8,000</b>, with payments made in phases as key milestones are reached.</p></div>
+          </details>
+          <details class="qa">
+            <summary>How long can a web design project usually take?<i></i></summary>
+            <div class="qa__body"><p>Most projects take around <b>10 to 12 weeks</b> from planning to launch. Complex stores, redesigns or advanced functionality can take longer, depending on scope, content and how quickly feedback is approved.</p></div>
+          </details>
+          <details class="qa">
+            <summary>Will I own the website once the project is complete?<i></i></summary>
+            <div class="qa__body"><p>Yes. Once final payment is made, full ownership passes to you — the site, design files and any custom functionality — with full admin access. No proprietary lock‑in.</p></div>
+          </details>
+          <details class="qa">
+            <summary>Can I update the website myself after launch?<i></i></summary>
+            <div class="qa__body"><p>Yes. Most sites are built on WordPress, so pages, text, images and sections are easy to manage. Your team gets a plain‑English walkthrough and documentation before handover.</p></div>
+          </details>
+          <details class="qa">
+            <summary>How do you manage feedback and revisions?<i></i></summary>
+            <div class="qa__body"><p>Work moves in defined phases. Desktop and mobile layouts are shared in Figma with clear feedback points at each stage, so structure and design are settled before any code is written.</p></div>
+          </details>
+          <details class="qa">
+            <summary>What do you need from me to get started?<i></i></summary>
+            <div class="qa__body"><p>Existing site details, branding, content, images and any functionality needs — plus analytics, hosting and domain access for redesigns. Don't worry if you don't have it all: discovery guides you through it.</p></div>
+          </details>
+          <details class="qa">
+            <summary>Do you provide post‑launch support and maintenance?<i></i></summary>
+            <div class="qa__body"><p>Every project includes <b>30 days of free support</b> after launch. Beyond that, flexible care plans cover CMS updates, security patches, performance checks and small improvements.</p></div>
+          </details>
+          <details class="qa">
+            <summary>How do you approach mobile design and technical SEO?<i></i></summary>
+            <div class="qa__body"><p>Every site is fully responsive as standard, with technical SEO built in — logical structure and fast, crawlable pages search engines understand from day one.</p></div>
+          </details>
+          <details class="qa">
+            <summary>What industries and sectors do you build websites for?<i></i></summary>
+            <div class="qa__body"><p>Many — from brochure sites to lead generation and feature‑rich stores. Structure and user journeys are shaped around the people you need to reach, to turn visitors into enquiries, bookings and sales.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta" id="contact">
+      <canvas class="cta__canvas" aria-hidden="true"></canvas>
+      <div class="cta__inner container">
+        <p class="eyebrow">Start your next website project</p>
+        <h2 class="cta__title">
+          <span class="reveal-line"><span>Let's build</span></span>
+          <span class="reveal-line"><span>something</span></span>
+          <span class="reveal-line"><span class="accent">bespoke.</span></span>
+        </h2>
+        <p class="cta__text">Call our Primrose Hill studio or complete the project planner — we'll come back within one working day.</p>
+        <div class="cta__actions">
+          <a href="mailto:hello@webpopdesign.com" class="btn btn--pink magnetic"><span>Ask for a Proposal</span><i class="btn__icon">→</i></a>
+          <a href="tel:+442079983935" class="btn btn--ghost magnetic"><span>020 7998 3935</span><i class="btn__icon">↗</i></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- BLOG -->
+    <section class="blog">
+      <div class="container">
+        <div class="blog__head">
+          <div>
+            <p class="eyebrow eyebrow--dark">Insights</p>
+            <h2 class="h2 split-lines">Web design tips &amp; <span class="accent">resources.</span></h2>
+          </div>
+          <a href="https://www.webpopdesign.com/what-is-a-bespoke-website/" class="btn btn--dark magnetic reveal-up" target="_blank" rel="noopener"><span>All Articles</span><i class="btn__icon">→</i></a>
+        </div>
+        <div class="blog__grid">
+          <a class="post" href="https://www.webpopdesign.com/what-is-a-bespoke-website/" target="_blank" rel="noopener">
+            <div class="post__img"><img src="https://www.webpopdesign.com/wp-content/uploads/2025/03/what-is-bespoke-website-design.png" alt="" loading="lazy" /></div>
+            <span class="post__tag">Guide</span>
+            <h3>What is a bespoke website? Meaning, benefits &amp; examples</h3>
+            <p>What custom website design means in practice and how it supports your brand, users and goals.</p>
+            <span class="post__more">Read article <i>→</i></span>
+          </a>
+          <a class="post" href="https://www.webpopdesign.com/custom-website-vs-template/" target="_blank" rel="noopener">
+            <div class="post__img"><img src="https://www.webpopdesign.com/wp-content/uploads/2026/04/custom-web-design-vs-templates.png" alt="" loading="lazy" /></div>
+            <span class="post__tag">Comparison</span>
+            <h3>Custom website vs template: which should you choose?</h3>
+            <p>Bespoke vs templates across design, SEO, mobile usability, cost, flexibility and long‑term growth.</p>
+            <span class="post__more">Read article <i>→</i></span>
+          </a>
+          <a class="post" href="https://www.webpopdesign.com/how-much-does-a-website-cost-uk/" target="_blank" rel="noopener">
+            <div class="post__img"><img src="https://www.webpopdesign.com/wp-content/uploads/2025/08/how-much-does-website-cost.jpg" alt="" loading="lazy" /></div>
+            <span class="post__tag">Pricing</span>
+            <h3>How much does a website cost in the UK in 2026?</h3>
+            <p>The factors behind website pricing — design depth, content, development, ecommerce and support.</p>
+            <span class="post__more">Read article <i>→</i></span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FLOATING DOCK -->
+  <div class="dock" aria-label="Quick contact">
+    <a href="mailto:hello@webpopdesign.com" class="dock__icon" aria-label="Email Webpop">✉</a>
+    <a href="#contact" class="dock__cta"><i></i>Book a call</a>
+    <a href="tel:+442079983935" class="dock__icon dock__phone" aria-label="Call Webpop">020 7998 3935</a>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__about">
+          <a href="#top" class="nav__logo">WEBPOP<span class="dot">.</span></a>
+          <p>An established London web design agency delivering bespoke websites, high‑performance ecommerce and expert WordPress development.</p>
+          <p class="footer__rating"><span class="stars">★★★★★</span> 5 star reviews on Google (20)</p>
+        </div>
+        <div>
+          <h4>Design</h4>
+          <ul>
+            <li><a href="#services">Website Design</a></li><li><a href="#services">Website Redesign</a></li>
+            <li><a href="#services">WordPress Web Design</a></li><li><a href="#services">Ecommerce Web Design</a></li>
+            <li><a href="#services">Shopify Web Design</a></li><li><a href="#services">Landing Page Design</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Development</h4>
+          <ul>
+            <li><a href="#services">Web Development</a></li><li><a href="#services">Frontend Development</a></li>
+            <li><a href="#services">WooCommerce</a></li><li><a href="#services">Plugin Development</a></li>
+            <li><a href="#services">WordPress Support</a></li><li><a href="#services">WordPress Page Speed</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="mailto:hello@webpopdesign.com">hello@webpopdesign.com</a></li>
+            <li><a href="tel:+442079983935">+44 20 7998 3935</a></li>
+            <li class="footer__addr">36 Gloucester Avenue<br />Primrose Hill, London<br />NW1 7BB</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__word" aria-hidden="true">WEBPOP<span class="dot">.</span></div>
+      <div class="footer__bottom">
+        <span>© Webpop Design 2026. All rights reserved.</span>
+        <span>Company No. 08847350 · VAT GB367610486</span>
+        <span class="footer__legal"><a href="#">Terms</a><a href="#">Privacy</a><a href="#">Cookies</a><a href="#">Accessibility</a></span>
+        <a href="#top" class="footer__top">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
